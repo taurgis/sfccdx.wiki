@@ -10,6 +10,8 @@ When creating and updating Custom Attributes on your Objects, you want to make s
   <summary markdown="span">Click here for detailed steps and commands of this scenario.</summary>
 <br />
 
+The first step is easy! In the root folder of your project execute the following command:
+
 ```powershell
 sfccdx attribute:get
 ```
