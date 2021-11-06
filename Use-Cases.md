@@ -46,7 +46,7 @@ Are you tired of creating a batch of attributes in the Business Manager? Want to
 <details>
   <summary markdown="span">Click here for detailed steps and commands of this scenario.</summary>
 <br />
-First, let's fetch all System attributes available on the object so we can easily copy-paste! We can do this by adding the option `-isa` (`--include-system-attributes`) to your get command.
+First, let's fetch all System attributes available on the object so we can easily copy-paste! We can do this by adding the option -isa ( --include-system-attributes ) to your get command.
 <br /><br />
 
 ```PowerShell
