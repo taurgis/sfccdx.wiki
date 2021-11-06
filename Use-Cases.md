@@ -8,6 +8,7 @@ Below you will find some use-cases to why I created this CLI tool.
 When creating and updating Custom Attributes on your Objects, you want to make sure that you have a backup if someone ever deletes or modifies its properties.
 <details>
   <summary markdown="span">Click here for detailed steps and commands of this scenario.</summary>
+<br />
 
 ```powershell
 sfccdx attribute:get
