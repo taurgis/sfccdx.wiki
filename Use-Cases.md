@@ -4,8 +4,10 @@ Below you will find some use-cases to why I created this CLI tool.
 > The below scenarios assume you have set up your connection with your environment.
 
 ## Backing up your metadata
-When creating and updating Custom Attributes on your Objects, you want to make sure that you have a backup if someone ever deletes or modifies its properties.
 
+When creating and updating Custom Attributes on your Objects, you want to make sure that you have a backup if someone ever deletes or modifies its properties.
+<details>
+  <summary markdown="span">Click here for detailed steps of this scenario.</summary>
 ### Commands to run
 
 ```powershell
@@ -33,3 +35,4 @@ The result should be something like this:
 ![Push Result](https://raw.githubusercontent.com/taurgis/sfccdx/master/wiki/images/attribute-updated.png)
 
 _Info: For now, it is not possible to push an entire object back in one go. (Will change in the future)_
+</details>
