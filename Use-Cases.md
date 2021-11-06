@@ -72,3 +72,21 @@ sfccdx attribute:push -o <object> -a customUUID
 All done! Your attribute should now be available on the instance.
 
 </details>
+
+## Change a Custom Attribute Type
+
+It doesn't happen often, but sometimes you made an attribute a String, but afterward thought it was better as a Double. It's an easy fix, right? Well... yes and no. Changing an attribute type is never easy:
+
+* It is removed from the attribute group
+* All its values on records are cleared
+
+There are some safeguards on the OCAPI for this, but you can re-create it with just one extra option to the `push` command.
+
+```PowerShell
+sfccdx attribute:push -o <object> -a customUUID -f
+```
+
+Using -f ( --force-recreate ), it is deleted and created again. This also happens in the Business Manager; you don't "see" it when you do it manually. This is also the reason why it disappears from Attribute Groups, and all values are cleared.
+
+
+
