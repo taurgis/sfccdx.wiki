@@ -86,7 +86,7 @@ There are some safeguards on the OCAPI for this, but you can re-create it with j
 sfccdx attribute:push -o <object> -a customUUID -f
 ```
 
-Using -f ( --force-recreate ), it is deleted and created again. This also happens in the Business Manager; you don't "see" it when you do it manually. This is also the reason why it disappears from Attribute Groups, and all values are cleared.
+Using `-f` ( `--force-recreate` ), it is deleted and created again. This also happens in the Business Manager; you don't "see" it when you do it manually. This is also the reason why it disappears from Attribute Groups, and all values are cleared.
 
 
 
