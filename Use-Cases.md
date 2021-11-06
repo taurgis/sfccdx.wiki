@@ -49,12 +49,26 @@ Are you tired of creating a batch of attributes in the Business Manager? Want to
 First, let's fetch all System attributes available on the object so we can easily copy-paste! We can do this by adding the option `-isa` (`--include-system-attributes`) to your get command.
 <br /><br />
 
-```
+```PowerShell
 sfccdx attribute:get -o <object> -isa
 ```
 
 SFCCDX will fetch all of our attributes, including the ones present by default. You should see something like this.
 
 ![UUID example](https://raw.githubusercontent.com/taurgis/sfccdx/master/wiki/images/system-attributes.png)
+
+Now that we have our example, let's copy the file `<attribute>.json` to the one we want in the same folder. For instance, `customUUID.json.`
+
+> Don't forget to change the `id `attribute within the JSON and all other attributes like `Display Name`.
+
+Now that the file is ready, execute the following command:
+
+```PowerShell
+sfccdx attribute:push -o <object> -a customUUID
+```
+
+![Create custom attribute](https://raw.githubusercontent.com/taurgis/sfccdx/master/wiki/images/creat-custom-field.png)
+
+All done! Your attribute should now be available on the instance.
 
 </details>
