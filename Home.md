@@ -12,7 +12,7 @@ I had a quick look at the OCAPI and thought to myself, "Hey, we can try to do so
 The purpose of this CLI is to easily fetch and deploy your objects (attributes & groups) to your Salesforce Commerce Cloud B2C environments!
 
 ## But how do I use this thing?
-To make it easier to understand, I have written out some use cases.
+I have written out some [use cases](https://github.com/taurgis/sfccdx/wiki/Use-Cases).
 
 
 
