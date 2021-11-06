@@ -59,7 +59,7 @@ SFCCDX will fetch all of our attributes, including the ones present by default. 
 
 Now that we have our example, let's copy the file `<attribute>.json` to the one we want in the same folder. For instance, `customUUID.json.`
 
-> Don't forget to change the `id `attribute within the JSON and all other attributes like `Display Name`.
+> Don't forget to change the `id` attribute within the JSON and all other attributes like `Display Name`.
 
 Now that the file is ready, execute the following command:
 
