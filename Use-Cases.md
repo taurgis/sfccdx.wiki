@@ -10,7 +10,7 @@ When creating and updating Custom Attributes on your Objects, you want to make s
   <summary markdown="span">Click here for detailed steps and commands of this scenario.</summary>
 <br />
 
-The first step is easy! In the root folder of your project execute the following command:
+The first step is easy! In the root folder of your project, execute the following command:
 
 ```powershell
 sfccdx attribute:get
@@ -37,4 +37,24 @@ The result should be something like this:
 ![Push Result](https://raw.githubusercontent.com/taurgis/sfccdx/master/wiki/images/attribute-updated.png)
 
 _Info: For now, it is not possible to push an entire object back in one go. (Will change in the future)_
+</details>
+
+## Creating new attributes
+
+Are you tired of creating a batch of attributes in the Business Manager? Want to copy-paste another attribute as a template and change the ID? Then we have the commands you need!
+
+<details>
+  <summary markdown="span">Click here for detailed steps and commands of this scenario.</summary>
+<br />
+First, let's fetch all System attributes available on the object so we can easily copy-paste! We can do this by adding the option `-isa` (`--include-system-attributes`) to your get command.
+<br /><br />
+
+```
+sfccdx attribute:get -o <object> -isa
+```
+
+SFCCDX will fetch all of our attributes, including the ones present by default. You should see something like this.
+
+![UUID example](https://raw.githubusercontent.com/taurgis/sfccdx/master/wiki/images/system-attributes.png)
+
 </details>
