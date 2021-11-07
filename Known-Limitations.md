@@ -1,6 +1,11 @@
 # OCAPI
 Not everything possible in the Business Manager is possible through the OCAPI, and the SystemObjectDefinitions API is no different.
 
+## Custom Objects
+Currently, the API makes it very hard to figure out what Custom Objects there are. For now, only System Objects are supported.
+
+_Custom Objects will be added soon!_
+
 ## Attribute
 ### value_definitions
 The attribute types that support multiple values like **Enum of Integers** or **Enum of Strings** can only be fetched but not written as documented [here](https://documentation.b2c.commercecloud.salesforce.com/DOC1/topic/com.demandware.dochelp/OCAPI/current/data/Documents/ObjectAttributeDefinition.html#id1123666000).
