@@ -6,4 +6,8 @@ Not everything possible in the Business Manager is possible through the OCAPI, a
 The attribute types that support multiple values like **Enum of Integers** or **Enum of Strings** can only be fetched but not written as documented [here](https://documentation.b2c.commercecloud.salesforce.com/DOC1/topic/com.demandware.dochelp/OCAPI/current/data/Documents/ObjectAttributeDefinition.html#id1123666000).
 
 ### default_value
-The default value can only be set with an update. When initially creating an attribute, this can not be set. This is similar behavior as the Business Manager
+The default value can only be set with an update. When initially creating an attribute, this can not be set. This is similar behavior to the Business Manager.
+
+The fix is strange but simple. Just execute the push command twice. 
+
+(This only applies to multi-value attributes, which are not fully supported anyway.)
