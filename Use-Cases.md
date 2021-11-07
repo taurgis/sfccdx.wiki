@@ -108,4 +108,22 @@ sfccdx attributegroup:get -o <object>
 
 This command will download all existing Attribute Groups (including the system ones) to the local file system in JSON files. It should look something like this:
 
+![Attribute Group Fetched](https://raw.githubusercontent.com/taurgis/sfccdx/master/wiki/images/attributegroup.png)
+
+Two files should have appeared:
+* A file containing the JSON describing the group and its details
+* A file containing a list of all attributes assigned to that Attribute Group (A JSON array)
+
+To assign more attributes to a group, add them to the file containing the list of assignments and push it back to the environment like this:
+
+```PowerShell
+sfccdx attributegroup:push -o <object> -g <attributegroup>
+```
+
+This should result in this in the terminal:
+
+![Updated Attribute Group](https://raw.githubusercontent.com/taurgis/sfccdx/master/wiki/images/attributegroup-updated.png)
+
+_The OCAPI only allows assigning attributes per attribute, so if you have an extensive list of attributes, you will see a message for each of them separately. I will look into using the Batch API later to resolve this._
+
 </details>
