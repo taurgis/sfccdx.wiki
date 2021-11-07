@@ -93,4 +93,19 @@ sfccdx attribute:push -o <object> -a customUUID -f
 Using `-f` ( `--force-recreate` ), it is deleted and created again. This also happens in the Business Manager; you don't "see" it when you do it manually. This is also the reason why it disappears from Attribute Groups, and all values are cleared.
 </details>
 
+## Managing Attribute Groups
+Besides managing your attributes in the Business Manager, assigning multiple attributes to a group (and keeping track of them) can be a hassle. Not to worry, you can quickly push and pull these!
 
+<details>
+  <summary markdown="span">Click here for detailed steps and commands of this scenario.</summary>
+<br />
+
+First of all, let us get those pesky Attribute Groups from the environment!
+
+```PowerShell
+sfccdx attributegroup:get -o <object>
+```
+
+This command will download all existing Attribute Groups (including the system ones) to the local file system in JSON files. It should look something like this:
+
+</details>
